@@ -1,0 +1,113 @@
+.skills-section {
+  padding: 80px 20px;
+  background: linear-gradient(to bottom right, #ffe4f0, #fff, #fbe8ff);
+}
+
+.skills-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.skills-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.skills-header h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #d63384;
+}
+
+.skills-header p {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.achievements {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  margin-bottom: 60px;
+}
+
+.achievement-card {
+  background: #fff;
+  border: 2px solid #fbc4e4;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.achievement-card:hover {
+  transform: scale(1.05);
+}
+
+.achievement-value {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #d63384;
+}
+
+.achievement-label {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 5px;
+}
+
+.categories {
+  display: flex;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.category-card {
+  background: #fff;
+  border: 2px solid #f8c8ec;
+  border-radius: 16px;
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.category-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 20px rgba(214, 51, 132, 0.2);
+}
+
+.category-card h3 {
+  font-size: 1.3rem;
+  color: #d63384;
+  margin-bottom: 15px;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-badge {
+  background: #ffe6f2;
+  border: 1px solid #f4a9d8;
+  color: #b83280;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  transition: background 0.3s ease;
+}
+
+.skill-badge:hover {
+  background: #fdd0ec;
+}
+
+.fun-quote {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 1.2rem;
+  color: #b83280;
+  font-weight: 500;
+}

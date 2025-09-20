@@ -1,0 +1,138 @@
+.about-section {
+  padding: 80px 20px;
+  background: linear-gradient(to bottom right, #fff, #ffe6f2, #fff);
+  text-align: center;
+}
+
+.about-header h2 {
+  font-size: 2.5rem;
+  color: hotpink;
+  margin-bottom: 15px;
+}
+
+.about-header p {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  max-width: 1100px;
+  margin: 60px auto;
+  align-items: center;
+}
+
+.about-photo {
+  position: relative;
+}
+
+.about-photo img {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(255, 105, 180, 0.4);
+}
+
+.caption {
+  margin-top: 10px;
+  font-style: italic;
+  color: #888;
+}
+
+.about-text {
+  text-align: left;
+}
+
+.about-text p {
+  margin-bottom: 20px;
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.7;
+}
+
+.about-text .highlight {
+  color: hotpink;
+  font-weight: bold;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.tags span {
+  padding: 8px 15px;
+  border-radius: 20px;
+  background: #ffe6f9;
+  color: #c2185b;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border: 1px solid #f8bbd0;
+}
+
+.about-highlights {
+  margin-top: 80px;
+}
+
+.about-highlights h3 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #444;
+}
+
+.highlight-grid {
+  display: grid;
+  gap: 25px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.highlight-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 6px 12px rgba(255, 105, 180, 0.2);
+  position: relative;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.highlight-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(255, 105, 180, 0.3);
+}
+
+.highlight-icon {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.highlight-card h4 {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  color: hotpink;
+}
+
+.highlight-card p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.highlight-number {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: linear-gradient(45deg, hotpink, fuchsia);
+  color: white;
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 50%;
+}

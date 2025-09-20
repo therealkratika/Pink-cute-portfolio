@@ -1,0 +1,180 @@
+.projects-section {
+  padding: 5rem 1rem;
+  background: linear-gradient(
+    to bottom right,
+    #ffffff,
+    #fff0f7,
+    #fdf0ff
+  );
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-header h2 {
+  font-size: 2.5rem;
+  color: #d63384;
+}
+
+.section-header p {
+  max-width: 700px;
+  margin: 0 auto;
+  color: #555;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* Project Card */
+.project-card {
+  margin-bottom: 4rem;
+  display: flex;
+  position: relative;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s;
+}
+
+.project-card:hover {
+  transform: scale(1.02);
+}
+
+.featured-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 6px;
+  width: 100%;
+  background: linear-gradient(to right, #ff6bcb, #d63384, #ffc107);
+}
+
+.project-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+}
+
+.reverse-layout {
+  direction: rtl;
+}
+
+.project-image {
+  position: relative;
+  overflow: hidden;
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s;
+}
+
+.project-card:hover .project-image img {
+  transform: scale(1.1);
+}
+
+.featured-badge {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  background: linear-gradient(to right, #ff6bcb, #d63384);
+  color: #fff;
+  padding: 0.4rem 1rem;
+  border-radius: 2rem;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+/* Project Content */
+.project-content {
+  padding: 2rem;
+  direction: ltr; /* Fix for reverse-layout text */
+}
+
+.project-content h3 {
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.project-content p {
+  color: #555;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+
+.tech-badge {
+  background: linear-gradient(to right, #ffe6f2, #fce7f3);
+  color: #d63384;
+  border: 1px solid #f9c5d5;
+  padding: 0.4rem 0.8rem;
+  border-radius: 0.6rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Buttons */
+.project-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.8rem 1.6rem;
+  border-radius: 0.6rem;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.live-btn {
+  background: linear-gradient(to right, #d63384, #ff6bcb);
+  color: #fff;
+}
+
+.live-btn:hover {
+  background: linear-gradient(to right, #c2185b, #e91e63);
+}
+
+.code-btn {
+  border: 2px solid #f48fb1;
+  color: #d63384;
+}
+
+.code-btn:hover {
+  background: #d63384;
+  color: #fff;
+}
+
+/* More Projects */
+.more-projects {
+  text-align: center;
+  margin-top: 4rem;
+}
+
+.github-btn {
+  background: linear-gradient(to right, #9c27b0, #e91e63);
+  color: #fff;
+  margin-top: 1rem;
+}
+
+.github-btn:hover {
+  background: linear-gradient(to right, #7b1fa2, #d81b60);
+}
